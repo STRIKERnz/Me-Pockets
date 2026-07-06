@@ -1,13 +1,13 @@
-package com.example;
+package com.mepockets;
 
 import net.runelite.client.RuneLite;
 import net.runelite.client.externalplugins.ExternalPluginManager;
 
-public class ExamplePluginTest
+public class MePocketsPluginTest
 {
 	public static void main(String[] args) throws Exception
 	{
-		ExternalPluginManager.loadBuiltin(ExamplePlugin.class);
+		ExternalPluginManager.loadBuiltin(MePocketsPlugin.class);
 		RuneLite.main(args);
 	}
 }
